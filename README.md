@@ -78,6 +78,7 @@ Pull requests are welcome. See [Contributing](CONTRIBUTING.md) for hints.
 * [System UI Tuner](https://github.com/zacharee/Tweaker) - View and modify hidden settings on Android devices `MIT`
 * [TapTap](https://github.com/KieronQuinn/TapTap) - Port of the double tap on the back of the device feature from Android 12 to any Android 7.0+ device `GPL-3.0`
 * [Taskbar](https://f-droid.org/packages/com.farmerbb.taskbar/) - Use a start menu to access apps. Shizuku can unlock additional features `Apache-2.0` [(Source code)](https://github.com/farmerbb/Taskbar)
+* [Bar-6](https://github.com/arcanosatan666/Bar-6) - Android status bar customization with iOS 27, HyperOS 4, One UI 9 and realme UI styles, dual SIM, millisecond clock and Shizuku-powered original status bar hiding. `Proprietary`
 
 ### Development utilities
 
